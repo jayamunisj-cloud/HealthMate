@@ -46,7 +46,7 @@ public class SignInActivity extends AppCompatActivity {
         });
 
     }
-
+    // Sign in user
     private void signInUser() {
 
         String email = etEmail.getText().toString().trim();

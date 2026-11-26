@@ -82,7 +82,10 @@ public class SearchRecordsActivity extends AppCompatActivity {
             Calendar today = Calendar.getInstance();
 
             DatePickerDialog datePicker = new DatePickerDialog(
-                    SearchRecordsActivity.this,
+                    new android.view.ContextThemeWrapper(
+                            SearchRecordsActivity.this,
+                            R.style.HealthMateDatePickerTheme
+                    ),
                     (view, year, month, dayOfMonth) -> {
 
                         String selectedDate = String.format(

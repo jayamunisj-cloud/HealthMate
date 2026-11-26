@@ -1,4 +1,3 @@
-
 package com.healthmate;
 
 import android.app.DatePickerDialog;

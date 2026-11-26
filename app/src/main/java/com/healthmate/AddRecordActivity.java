@@ -90,7 +90,10 @@ public class AddRecordActivity extends AppCompatActivity {
             int day = calendar.get(Calendar.DAY_OF_MONTH);
 
             DatePickerDialog datePicker = new DatePickerDialog(
+                    new android.view.ContextThemeWrapper(
                     AddRecordActivity.this,
+                    R.style.HealthMateDatePickerTheme
+                    ),
                     (view, selectedYear, selectedMonth, selectedDay) -> {
 
                         String selectedDate = String.format(
